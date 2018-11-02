@@ -9,10 +9,9 @@
 |Trigger |“New problem” button is selected|
 |Precondition |Current user is (logged in) patient|
 |PostCondition |Problem is created and trigger for changes to be synced when possible is set. User is prompted to create a new record for the problem. On confirm, they are launched into the CreateRecord task, otherwise they are sent to the landing page (viewproblems task)|
-|Basic flow |(1) User selects the new problem Button |
-            |(2) The application displays a box and prompts the users to input a problem|
-             (3) User inputs the problem
-             (4) The application displays a box and prompts the users to input create a new record
+|Basic flow |1. User selects the new problem Button 2.The application displays a box and prompts the users to input a problem
+(3) User inputs the problem
+(4) The application displays a box and prompts the users to input create a new record
              (5) The user creates a record|
 
 
