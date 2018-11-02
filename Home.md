@@ -23,7 +23,7 @@
 |PostCondition |List of problems for selected patient is shown|
 |Basic flow | 1. The user clicks the view problems button <br>2.The application will display a list of the problems |
 |Exceptions| **No Existing Problem Exception**<br>1. The user has no existing problems<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no exist problem
+   &nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no exist problem|
 
 
 
@@ -57,6 +57,8 @@
 |Trigger |“Delete” button is selected|
 |Precondition |Current user is a patient and is in ViewProblem task|
 |PostCondition |Problem and associated data (records, photos, etc) are deleted. Trigger for changes to be synced when possible is set and user is returned to ViewProblems task|
+|Exceptions| **No Existing Problem Exception**<br>1. The user has no existing problems<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no exist problem|
 
 | Use Case |US 02.07.01 AddProblemComment|
 |-|-|
